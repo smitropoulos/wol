@@ -1,7 +1,6 @@
 #include <inet_oper.h>
 #include <inet_spec_packet.h>
-#include <cstdio>
-#include <cstdlib>
+#include <stdio.h>
 
 int main(int argc, char **argv) {
 
