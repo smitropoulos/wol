@@ -1,6 +1,7 @@
 #include <inet_oper.h>
 #include <inet_spec_packet.h>
 #include <stdio.h>
+#include <stdlib.h>
 
 
 #define MAGIC_PACKET_LENGTH 102
